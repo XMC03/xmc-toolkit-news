@@ -8,7 +8,7 @@ There is no `news.json` yet, because there is no message yet.
 
 Every message is signed with a secret key that only XMC has. The app checks the signature and shows nothing that XMC did not sign, even if someone changes the file here.
 
-XMC Toolkit reads this file at most twice a day. It sends nothing about you or your PC. You can turn the messages off in the app, under Safety.
+XMC Toolkit reads this file at most twice a day. It sends nothing about you or your PC. GitHub can see your internet address, as any website can. You can turn the messages off in the app, under Safety.
 
 ## Be careful with fake messages
 
